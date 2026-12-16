@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services — CodeInsightLab</title>
+<meta name="description" content="Product engineering, code intelligence, security audits, modernisation, cloud platform and embedded teams. How CodeInsightLab engagements are scoped, priced and delivered.">
+<meta name="theme-color" content="#060910">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="page-glow" aria-hidden="true"></div>
+<div class="grid-overlay" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="shell">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M9 6.5 4.5 12 9 17.5" stroke="#35e0b0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M15 6.5 19.5 12 15 17.5" stroke="#6f8cff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="12" cy="12" r="2.1" fill="#eaf0fb"/>
+          </svg>
+        </span>
+        <span class="brand__name">Code<span>Insight</span>Lab</span>
+      </a>
+
+      <div class="nav__links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="services.html" aria-current="page">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="nav__actions">
+        <a class="btn" href="contact.html">Book a call</a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="shell">
+      <p class="page-hero__crumb"><a href="index.html">Home</a> / Services</p>
+      <h1>Services built around what your code needs next</h1>
+      <p>We work in three shapes: a fixed-scope audit, a scoped build, or an embedded team. Same engineers, same standards, different commitment.</p>
+      <div class="btn-row page-hero__actions">
+        <a class="btn" href="contact.html">Scope an engagement</a>
+        <a class="btn btn--ghost" href="#engagements">Compare formats</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= engagement formats ================= -->
+  <section class="section" id="engagements">
+    <div class="shell">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Engagement formats</span>
+        <h2>Three ways to start, one standard of work</h2>
+        <p>Most clients begin with the audit because it de-risks everything that follows. You are never obliged to continue.</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="card" data-reveal>
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </span>
+          <h3>Insight audit</h3>
+          <p>A read-only, fixed-price review of an existing codebase. Two weeks, no access to production required.</p>
+          <ul class="card__list">
+            <li>From 2 weeks &middot; fixed fee</li>
+            <li>Ranked findings report</li>
+            <li>Remediation plan included</li>
+          </ul>
+        </article>
+
+        <article class="card" data-reveal="60">
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="18" cy="17" r="2.2" stroke="currentColor" stroke-width="1.8"/></svg>
+          </span>
+          <h3>Scoped build</h3>
+          <p>A defined outcome with a defined price: a service, a migration, a platform, shipped in increments.</p>
+          <ul class="card__list">
+            <li>From 6 weeks &middot; milestone-based</li>
+            <li>Weekly demo, Friday</li>
+            <li>Handover and warranty month</li>
+          </ul>
+        </article>
+
+        <article class="card" data-reveal="120">
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3.2 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <h3>Embedded team</h3>
+          <p>Two to five senior engineers inside your process, your board, and your on-call rotation.</p>
+          <ul class="card__list">
+            <li>Quarterly rolling &middot; per seat</li>
+            <li>Joins your standup day one</li>
+            <li>Knowledge transfer by default</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= service detail: audit ================= -->
+  <section class="section section--tight">
+    <div class="shell">
+      <div class="split">
+        <div data-reveal>
+          <span class="eyebrow">01 &mdash; Code intelligence</span>
+          <h2>Know what is in the system</h2>
+          <p class="lede">Static analysis tells you what a linter thinks. We tell you what is actually risky: which module nobody understands, which query runs ten thousand times an hour, which dependency has been abandoned.</p>
+          <div class="chips">
+            <span>Dependency graph</span>
+            <span>Dead code</span>
+            <span>Test gaps</span>
+            <span>Hot paths</span>
+            <span>Schema drift</span>
+            <span>CI health</span>
+          </div>
+        </div>
+        <div class="split__media" data-reveal="80">
+          <div class="code-panel" aria-hidden="true">
+            <div class="code-panel__bar">
+              <span class="code-panel__dot"></span>
+              <span class="code-panel__dot"></span>
+              <span class="code-panel__dot"></span>
+              <span class="code-panel__file">insight graph &mdash; summary</span>
+            </div>
+            <pre class="code-panel__body"><span class="tok-com">modules</span>          214
+<span class="tok-com">cyclic groups</span>      3
+<span class="tok-com">unreferenced</span>      27  <span class="tok-com">files</span>
+<span class="tok-com">untested (hot)</span>    11  <span class="tok-com">modules</span>
+<span class="tok-com">p95 latency</span>     1.9s  <span class="tok-com">(budget 1.4s)</span>
+<span class="tok-com">ci duration</span>    18.2m
+
+<span class="tok-attr">top offender</span>
+  src/api/orders.ts:142
+  <span class="tok-num">1</span> query per row &rarr; <span class="tok-num">3,840</span> / hr
+  fix: single join &mdash; est. <span class="tok-num">-61%</span> p95</pre>
+            <div class="code-panel__foot">
+              <span>&#10003; evidence attached per finding</span>
+              <span>report.pdf</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= service detail: security ================= -->
+  <section class="section section--tight">
+    <div class="shell">
+      <div class="split split--reverse">
+        <div data-reveal>
+          <span class="eyebrow">02 &mdash; Security &amp; audits</span>
+          <h2>Find the hole before someone else does</h2>
+          <p class="lede">A practical review of authentication, authorisation, data flow, and third-party trust — written so a developer can act on it the same week, and a compliance reviewer can accept it later.</p>
+          <div class="chips">
+            <span>Threat modelling</span>
+            <span>OWASP Top 10</span>
+            <span>Auth &amp; sessions</span>
+            <span>Secrets hygiene</span>
+            <span>Supply chain</span>
+            <span>Data residency</span>
+          </div>
+        </div>
+        <div class="split__media" data-reveal="80">
+          <div class="report" aria-hidden="true">
+            <div class="report__head">
+              <span><b>security-review</b> &middot; 6 domains</span>
+              <span>read-only</span>
+            </div>
+            <div class="report__rows" style="padding-top:16px">
+              <div class="report__row">
+                <span class="pill pill--high">High</span>
+                <span>Refresh token reusable after logout</span>
+                <span>auth/</span>
+              </div>
+              <div class="report__row">
+                <span class="pill pill--high">High</span>
+                <span>Missing object-level authorisation</span>
+                <span>api/users</span>
+              </div>
+              <div class="report__row">
+                <span class="pill pill--med">Medium</span>
+                <span>Verbose errors leak stack traces</span>
+                <span>middleware</span>
+              </div>
+              <div class="report__row">
+                <span class="pill pill--med">Medium</span>
+                <span>No rate limit on OTP endpoint</span>
+                <span>api/auth</span>
+              </div>
+              <div class="report__row">
+                <span class="pill pill--ok">Pass</span>
+                <span>Secrets in managed vault</span>
+                <span>infra/</span>
+              </div>
+              <div class="report__row">
+                <span class="pill pill--ok">Pass</span>
+                <span>Dependencies signed &amp; pinned</span>
+                <span>lockfile</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= what every engagement includes ================= -->
+  <section class="section">
+    <div class="shell">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Included by default</span>
+        <h2>Things we do not charge extra for</h2>
+        <p>These are not upsells. They are the baseline of a professional engagement, and their absence is why projects get stuck after the consultants leave.</p>
+      </div>
+
+      <div class="card-grid">
+        <div class="index-card" data-reveal>
+          <span class="index-card__num">A / 01</span>
+          <h3>Architecture decision records</h3>
+          <p>Every significant choice written down with the trade-offs, so future engineers see why, not just what.</p>
+        </div>
+        <div class="index-card" data-reveal="60">
+          <span class="index-card__num">A / 02</span>
+          <h3>Recorded walkthroughs</h3>
+          <p>Short screen recordings for each major subsystem. New hires watch them instead of interrupting your lead.</p>
+        </div>
+        <div class="index-card" data-reveal="120">
+          <span class="index-card__num">A / 03</span>
+          <h3>Runbooks and alerting</h3>
+          <p>What breaks, how you know, and what to do at 2am — written before we hand anything over.</p>
+        </div>
+        <div class="index-card" data-reveal>
+          <span class="index-card__num">A / 04</span>
+          <h3>One month of warranty</h3>
+          <p>Bugs in what we built get fixed at our cost for 30 days after acceptance. No argument, no invoice.</p>
+        </div>
+        <div class="index-card" data-reveal="60">
+          <span class="index-card__num">A / 05</span>
+          <h3>Access that ends cleanly</h3>
+          <p>We use named accounts, scoped credentials, and a documented offboarding checklist on the last day.</p>
+        </div>
+        <div class="index-card" data-reveal="120">
+          <span class="index-card__num">A / 06</span>
+          <h3>Fixed weekly reporting</h3>
+          <p>A short written note every Friday: what shipped, what slipped, what we need from you. Nothing else.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="section section--tight">
+    <div class="shell">
+      <div class="cols-2">
+        <div data-reveal>
+          <span class="eyebrow">Questions</span>
+          <h2 style="font-size:clamp(1.8rem,3.4vw,2.4rem);margin-bottom:16px">The things people ask first</h2>
+          <p style="color:var(--ink-soft)">If your question is not here, write it to us directly — we answer every one, including the ones where the answer is "we are not the right fit".</p>
+          <div class="btn-row" style="margin-top:26px">
+            <a class="btn btn--ghost" href="contact.html">Ask us anything</a>
+          </div>
+        </div>
+
+        <div class="faq" data-reveal="60">
+          <div class="faq__item">
+            <button class="faq__q" type="button" aria-expanded="false">How quickly can you start?<i aria-hidden="true"></i></button>
+            <div class="faq__a"><p>Audits usually start within two weeks of a signed scope. Builds and embedded teams typically start within four to six weeks, depending on what is already in flight. If you have a hard deadline, say so in the first call — we will tell you honestly whether we can meet it.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" type="button" aria-expanded="false">Do we need to give you production access?<i aria-hidden="true"></i></button>
+            <div class="faq__a"><p>Not for an audit. A read-only repository and a staging environment are enough for most reviews. For builds we need deploy access to environments you own, and we work inside your cloud accounts rather than ours.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" type="button" aria-expanded="false">Who actually does the work?<i aria-hidden="true"></i></button>
+            <div class="faq__a"><p>The people you meet in the first call. We do not run a sales-to-delivery handoff, and we do not subcontract. If a named engineer leaves an engagement, you are told before their replacement starts.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" type="button" aria-expanded="false">Can you work with our existing team and process?<i aria-hidden="true"></i></button>
+            <div class="faq__a"><p>That is the normal case. We adopt your board, your branch strategy, and your review rules. Where we suggest a change, it comes with a reason and a rollback path rather than a mandate.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" type="button" aria-expanded="false">What does an audit cost?<i aria-hidden="true"></i></button>
+            <div class="faq__a"><p>Fixed fee, quoted after a 30-minute call and a look at repository size. It does not scale with how many findings we produce — we are not incentivised to pad the report, and you are not paying per page.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" type="button" aria-expanded="false">What happens to our data?<i aria-hidden="true"></i></button>
+            <div class="faq__a"><p>Source code stays on your infrastructure wherever possible. Where we must copy it, we use encrypted, access-controlled environments that are destroyed at the end of the engagement, and we sign your NDA or ours before access is granted.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="section section--tight">
+    <div class="shell">
+      <div class="cta" data-reveal>
+        <h2>Not sure which format fits?</h2>
+        <p>Describe the problem in a paragraph. We will tell you whether it calls for an audit, a build, or a conversation with someone else entirely.</p>
+        <div class="btn-row">
+          <a class="btn" href="contact.html">
+            Talk to an engineer
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M9 6.5 4.5 12 9 17.5" stroke="#35e0b0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M15 6.5 19.5 12 15 17.5" stroke="#6f8cff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="12" cy="12" r="2.1" fill="#eaf0fb"/>
+            </svg>
+          </span>
+          <span class="brand__name">Code<span>Insight</span>Lab</span>
+        </a>
+        <p>A software engineering studio for teams that need to understand their systems before they change them.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Product engineering</a></li>
+          <li><a href="services.html">Code intelligence</a></li>
+          <li><a href="services.html">Security &amp; audits</a></li>
+          <li><a href="services.html">Modernisation</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="about.html">How we work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html">Careers</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="mailto:hello@codeinsightlab.com">hello@codeinsightlab.com</a></li>
+          <li><a href="tel:+15550142280">+1 (555) 014-2280</a></li>
+          <li>Remote-first &middot; EU &amp; US hours</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>&copy; <span data-year>2026</span> CodeInsightLab. All rights reserved.</span>
+      <div class="footer__social">
+        <a href="#" aria-label="CodeInsightLab on GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+        </a>
+        <a href="#" aria-label="CodeInsightLab on LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6 0h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.75V21h-4v-5.6c0-1.34-.03-3.06-1.9-3.06-1.9 0-2.2 1.45-2.2 2.96V21H9V9Z"/></svg>
+        </a>
+        <a href="#" aria-label="CodeInsightLab on X">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3h3.1l-6.8 7.8L21.9 21h-5.9l-4.6-6-5.3 6H3l7.1-8.1L2.6 3h6l4.3 5.7L17.5 3Zm-1.1 16.1h1.7L7.7 4.8H5.9l10.5 14.3Z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
