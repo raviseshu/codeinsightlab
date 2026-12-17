@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060910"/>
+      <stop offset="100%" stop-color="#0a101d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <g transform="translate(600, 315)">
+    <path d="M-135 0 L-67.5 67.5 L-135 135" stroke="#35e0b0" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M135 0 L67.5 67.5 L135 135" stroke="#6f8cff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="0" cy="67.5" r="16" fill="#eaf0fb"/>
+  </g>
+  <text x="600" y="420" font-family="'Space Grotesk', sans-serif" font-size="56" font-weight="700" fill="#eaf0fb" text-anchor="middle" letter-spacing="-0.02em">CodeInsightLab</text>
+  <text x="600" y="490" font-family="Inter, sans-serif" font-size="24" fill="#b9c5da" text-anchor="middle">Software engineering, code intelligence &amp; audits</text>
+</svg>
