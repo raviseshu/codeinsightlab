@@ -17,16 +17,33 @@
   var links = document.querySelector(".nav__links");
 
   if (toggle && links) {
+    var closeMenu = function () {
+      links.classList.remove("is-open");
+      toggle.setAttribute("aria-expanded", "false");
+      document.body.classList.remove("is-scroll-locked");
+    };
+
     toggle.addEventListener("click", function () {
       var open = links.classList.toggle("is-open");
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      document.body.classList.toggle("is-scroll-locked", open);
     });
 
     links.addEventListener("click", function (e) {
-      if (e.target.closest("a")) {
-        links.classList.remove("is-open");
-        toggle.setAttribute("aria-expanded", "false");
+      if (e.target.closest("a")) closeMenu();
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && links.classList.contains("is-open")) {
+        closeMenu();
+        toggle.focus();
       }
+    });
+
+    document.addEventListener("click", function (e) {
+      if (!links.classList.contains("is-open")) return;
+      if (links.contains(e.target) || toggle.contains(e.target)) return;
+      closeMenu();
     });
   }
 
@@ -99,17 +116,92 @@
   /* ---------- contact form ---------- */
   var form = document.querySelector("[data-contact-form]");
   if (form) {
+    var status = form.querySelector(".form-status");
+
+    var setStatus = function (message, isError) {
+      if (!status) return;
+      status.textContent = message;
+      status.setAttribute("role", "status");
+      status.classList.add("is-visible");
+      status.classList.toggle("is-error", Boolean(isError));
+    };
+
+    var markInvalid = function (field, bad) {
+      var wrap = field.closest(".field");
+      if (wrap) wrap.classList.toggle("is-invalid", bad);
+      if (bad) field.setAttribute("aria-invalid", "true");
+      else field.removeAttribute("aria-invalid");
+    };
+
+    form.querySelectorAll("input, textarea, select").forEach(function (field) {
+      field.addEventListener("input", function () { markInvalid(field, false); });
+    });
+
     form.addEventListener("submit", function (e) {
       e.preventDefault();
-      var status = form.querySelector(".form-status");
-      if (status) {
-        status.textContent =
-          "Thanks — your message is ready to send. This demo form has no server attached yet, " +
-          "so nothing left your browser. Email hello@codeinsightlab.com and we will reply within one business day.";
-        status.classList.add("is-visible");
-        status.setAttribute("role", "status");
+
+      var firstBad = null;
+
+      form.querySelectorAll("[required]").forEach(function (field) {
+        var value = (field.value || "").trim();
+        var bad = value === "" ||
+          (field.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value));
+        markInvalid(field, bad);
+        if (bad && !firstBad) firstBad = field;
+      });
+
+      if (firstBad) {
+        var label = firstBad.labels && firstBad.labels[0]
+          ? firstBad.labels[0].textContent.trim().toLowerCase()
+          : "the missing details";
+        setStatus("Please check " + label + " and send again.", true);
+        firstBad.focus();
+        return;
       }
-      form.reset();
+
+      // Static site: hand the brief to the visitor's mail client rather than a backend.
+      var data = new FormData(form);
+      var fields = [
+        ["name", "Name"],
+        ["email", "Email"],
+        ["company", "Company"],
+        ["interest", "Needs"],
+        ["budget", "Budget"],
+        ["message", "Message"]
+      ];
+      var lines = [];
+      fields.forEach(function (pair) {
+        var value = String(data.get(pair[0]) || "").trim();
+        if (value) lines.push(pair[1] + ": " + value);
+      });
+
+      var subject = "Project enquiry — " +
+        (String(data.get("company") || "").trim() || String(data.get("name") || "").trim() || "new enquiry");
+
+      window.location.href = "mailto:hello@codeinsightlab.com" +
+        "?subject=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(lines.join("\n"));
+
+      setStatus(
+        "Opening your email app with this brief filled in. If nothing opens, send the same details to " +
+        "hello@codeinsightlab.com — an engineer replies within one business day.",
+        false
+      );
+    });
+  }
+
+  /* ---------- back to top ---------- */
+
+  var backToTop = document.querySelector(".back-to-top");
+  if (backToTop) {
+    var toggleBackToTop = function () {
+      backToTop.classList.toggle("is-visible", window.scrollY > 300);
+    };
+    window.addEventListener("scroll", toggleBackToTop, { passive: true });
+    toggleBackToTop();
+
+    backToTop.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
     });
   }
 
