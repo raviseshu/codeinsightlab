@@ -106,6 +106,24 @@ p { margin: 0; }
 
 main { position: relative; z-index: 1; }
 
+.skip-link {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translate(-50%, -200%);
+  z-index: 200;
+  padding: 11px 20px;
+  border-radius: 999px;
+  background: var(--mint);
+  color: #04140f;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: transform 0.2s ease;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible { transform: translate(-50%, 0); }
+
 .section {
   padding-block: 104px;
   position: relative;
@@ -161,6 +179,10 @@ main { position: relative; z-index: 1; }
 }
 
 .section-head--center p { margin-inline: auto; }
+
+/* ---------- utilities ---------- */
+
+.text-center { text-align: center; }
 
 .lede {
   color: var(--ink-soft);
@@ -342,6 +364,50 @@ main { position: relative; z-index: 1; }
 }
 
 .nav__toggle span + span { margin-top: 5px; }
+
+/* ---------- body scroll lock ---------- */
+
+body.is-scroll-locked {
+  overflow: hidden;
+  touch-action: none;
+}
+
+/* ---------- back to top ---------- */
+
+.back-to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 50;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid var(--line-strong);
+  background: rgba(17, 26, 45, 0.85);
+  backdrop-filter: blur(12px);
+  color: var(--ink);
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease, border-color 0.2s ease;
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  border-color: var(--mint);
+  color: var(--mint);
+  transform: translateY(-2px);
+}
+
+.back-to-top svg { width: 18px; height: 18px; }
 
 .nav__toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(6.6px) rotate(45deg); }
 .nav__toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
@@ -1348,6 +1414,19 @@ main { position: relative; z-index: 1; }
 }
 
 .form-status.is-visible { display: block; }
+
+.form-status.is-error {
+  border-color: rgba(255, 107, 107, 0.42);
+  background: rgba(255, 107, 107, 0.1);
+  color: #ff8f8f;
+}
+
+.field.is-invalid input,
+.field.is-invalid select,
+.field.is-invalid textarea {
+  border-color: rgba(255, 107, 107, 0.62);
+  background: rgba(255, 107, 107, 0.05);
+}
 
 /* ---------- contact aside ---------- */
 
